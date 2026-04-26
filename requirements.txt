@@ -1,0 +1,8 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+u8darts[torch]
+torch
+pytorch-forecasting
+pytorch-lightning
